@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="aplikasi daftar belanja harian sederhana untuk mencatat barang yang akan di beli"
+    />
+    <title>daftar belanja harian - nunu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- judul app web start -->
+    <header class="app-title">
+      <h1>aplikasi belanja harian</h1>
+    </header>
+    <!-- judul app web end -->
+
+    <!-- main app start -->
+    <main class="app-content">
+      <!-- form input start -->
+      <form class="input-section" id="shoppingForm">
+        <!-- input nama barang -->
+        <label for="inputName" class="sr-only">nama barang</label>
+        <input
+          type="text"
+          name="inputName"
+          id="inputName"
+          class="input-name"
+          placeholder="ex. tepung terigu"
+          autocomplete="off"
+          required
+        />
+
+        <!-- input jumlah kuantitas -->
+        <label for="inputQty" class="sr-only">Jumlah</label>
+        <input
+          type="number"
+          name="inputQty"
+          id="inputQty"
+          class="input-qty"
+          placeholder="jumlah"
+          min="1"
+          step="1"
+          required
+        />
+
+        <!-- input select unit -->
+        <label for="selectUnit" class="sr-only">satuan</label>
+        <select name="selectUnit" id="selectUnit" class="select-unit">
+          <option value="pcs">pcs</option>
+          <option value="kilo">kilo</option>
+          <option value="liter">liter</option>
+          <option value="lusin">lusin</option>
+        </select>
+
+        <!-- button tambah list -->
+        <button type="submit" class="add-btn" id="addBtn">Tambah</button>
+      </form>
+      <!-- form input end -->
+
+      <!-- tanggal start -->
+      <div class="date-info">
+        <p class="date-text" id="currentDate">memuat tanggal...</p>
+      </div>
+      <!-- tanggal end -->
+
+      <!-- list item daftar belanja start -->
+      <div class="list-section">
+        <p class="empty-state" id="emptyState">Belum ada data yang di input</p>
+        <ul class="shopping-list" id="shoppingList" aria-live="polite">
+          <!-- list item -->
+        </ul>
+      </div>
+      <!-- list item daftar belanja end -->
+    </main>
+    <!-- main app end -->
+
+    <!-- footer start -->
+    <footer class="content-footer">
+      <p>Aplikasi dibuat oleh nunu</p>
+    </footer>
+    <!-- footer end -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
